@@ -1,0 +1,36 @@
+COUNTRY WINGS — Inventario Cocina (Subir a GitHub Pages / Cloudflare / Netlify)
+================================================================================
+
+Esta carpeta contiene la build de producción lista para publicar.
+
+QUÉ INCLUYE:
+  - 88 productos en 8 categorías (Salsa de Alitas, Lácteos, Congelados,
+    Condimentos, Plástico, Verduras, Limpieza y Abarrotes), con el inventario
+    inicial del cuaderno ya capturado.
+  - Colores rojo/blanco estilo Country Wings (logo redondo incluido).
+  - Modo «Conteo Ciego» para empleados + discrepancias para el Admin.
+  - Pestaña «Fugas y Resumen» (Admin): mermas por motivo, Top 10 consumo,
+    comparativa vs semana anterior y auditoría anti-fugas.
+  - «Personalizador Instantáneo de Marca» (Admin): nombre, moneda y logo
+    desde la galería en 10 segundos, con restauración a Country Wings.
+  - Órdenes por WhatsApp al proveedor + Reporte de Cierre Diario.
+  - Sincronización en vivo entre teléfonos (código de sala / MQTT).
+
+CÓMO PUBLICAR EN GITHUB PAGES:
+  1. Crea un repositorio nuevo (ej. country-wings).
+  2. Sube TODO el contenido de esta carpeta a la rama principal (main).
+     Incluye los archivos ocultos: .nojekyll y _headers.
+  3. En Settings → Pages → Source: rama main / carpeta root.
+  4. Espera 1-2 minutos y abre: https://TU_USUARIO.github.io/TU_REPO/
+
+CÓMO PUBLICAR EN CLOUDFLARE PAGES / NETLIFY:
+  - Arrastra y suelta esta carpeta completa (Direct Upload).
+  - El archivo _headers ya trae la configuración correcta.
+
+LA APP ES 100% STANDALONE (PWA):
+  - Se instala desde el navegador del celular («Agregar a pantalla de inicio»).
+  - Funciona sin internet; los datos quedan en el dispositivo.
+  - Sincroniza en vivo entre los celulares de la cocina.
+
+Consejo: el Admin entra tocando «Admin» y puede poner un PIN para que
+solo usted vea costos, fugas y el catálogo.
