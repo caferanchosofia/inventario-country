@@ -1,0 +1,25 @@
+COUNTRY WINGS - CODIGO FUENTE (para GitHub + Vercel/Netlify con build automatica)
+=================================================================================
+
+Este es el PROYECTO con el codigo (no la build). Sirve para:
+  - Subirlo a GitHub y conectarlo a Vercel -> Vercel lo compila y publica solo,
+    y cada vez que actualices el codigo se redespliega automaticamente.
+
+CONFIGURACION QUE YA VIENE LISTA (no hay que tocar nada):
+  - vercel.json:  Build Command = npm run build  |  Output Directory = public
+  - El build genera la app en public/ y tambien en dist/ (copia de seguridad).
+
+PASOS (PC):
+  1. Crea un repositorio en GitHub (ej. country-wings).
+  2. Sube TODO el contenido de esta carpeta a la rama main
+     (Code -> Add file -> Upload files, o con git push).
+  3. En vercel.com/new: Import Git Repository -> elige el repo -> Deploy.
+  4. Listo. No cambies Framework ni carpetas: vercel.json manda.
+
+PASOS (CELULAR):
+  1. github.com -> tu repo -> Add file -> Upload files -> selecciona los
+     archivos (hazlo por partes si hay muchas: primero src, luego el resto).
+  2. Cuando este todo subido, ve a vercel.com desde el navegador e importa
+     el repositorio igual que arriba.
+
+NOTA: la carpeta node_modules NO va incluida; Vercel la instala sola al compilar.
