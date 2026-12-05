@@ -1,4 +1,4 @@
-const CACHE_NAME = "country-wings-v1796486861159";
+const CACHE_NAME = "country-wings-v1796488109434";
 const PRECACHE_URLS = [
   "/",
   "/index.html",
