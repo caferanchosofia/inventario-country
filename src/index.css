@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* iPhone Notch / Dynamic Island & Home Indicator safe areas */
+.ios-safe-header {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.ios-safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem);
+}
+
+/* Remove native number arrows inside compact spreadsheet cells */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Custom thin scrollbar for horizontal table & category pills */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  @page {
+    size: portrait;
+    margin: 0.6cm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 9pt !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  table.print-sheet {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 8.5pt;
+  }
+  table.print-sheet th,
+  table.print-sheet td {
+    border: 1px solid #000000 !important;
+    padding: 2px 4px !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  table.print-sheet thead {
+    display: table-header-group;
+  }
+  table.print-sheet tr {
+    page-break-inside: avoid;
+  }
+}
